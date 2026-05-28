@@ -159,17 +159,6 @@ Identifies high-demand products for better stock planning.
 
 Helps identify high-potential regions for future growth.
 
----
-
-# 📷 Dashboard Preview
-
-*Add your dashboard screenshots here*
-
-Example:
-
-```md
-![Dashboard Preview](dashboard.png)
-```
 
 ---
 
